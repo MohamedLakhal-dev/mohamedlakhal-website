@@ -1,0 +1,70 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    display: flex;
+    flex-direction: row;
+    flex: 1;
+}
+
+footer {
+    background-color: var(--bg);
+    border-top: 1px solid var(--border);
+    color: var(--text);
+    padding: 0rem 1rem;
+}
+
+#canvas-section {
+    background-color: var(--bg);
+    flex: 1;
+    margin: 1rem 0 1rem 1rem;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#gl-canvas {
+    width: 512;
+    height: 512;
+}
+
+#snippet-section {
+    background-color: var(--bg);
+    flex: 1;
+    font-size: 1rem;
+    margin: 1rem 1rem 1rem 0;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+@media only screen and (max-width: 600px) {
+    main {
+        flex-direction: column;
+    }
+
+    #canvas-section {
+    background-color: var(--bg);
+    flex: 1;
+    margin: 1rem;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    }
+
+    #snippet-section {
+    background-color: var(--bg);
+    flex: 1;
+    font-size: 0.75rem;
+    margin: 1rem;
+    text-align: center;
+    }
+}

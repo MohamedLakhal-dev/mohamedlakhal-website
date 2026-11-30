@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+    <head>
+        <title>Mohamed Lakhal</title>
+        <link rel="icon" type="image/x-icon" href="favicon.ico">
+        <link rel="stylesheet" href="style.css">
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.24.1/themes/prism-okaidia.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="index.css">
+        <meta charset="UTF-8">
+        <meta name="author" content="Vitamine">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.24.1/prism.min.js" defer></script>
+        <script src="script.js" defer></script>
+        <script src="darkmode.js" defer></script>
+    </head>
+    <body>
+        <nav id="main-navbar">
+            <h1><a href="./index.html">Mohamed Lakhal</a></h1>
+            <div id="navigation-bar-spacer"></div>
+            <a href="./cv.html">CV</a>
+            <a href="./portfolio.html">Portfolio</a>
+            <button type="button" id="theme-switch">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                width="24px" fill="#e3e3e3"><path d="M480-120q-150 0-255-105T120-480q0-150
+                105-255t255-105q14 0 27.5 1t26.5 3q-41 29-65.5 75.5T444-660q0 90 63 153t153
+                63q55 0 101-24.5t75-65.5q2 13 3 26.5t1 27.5q0 150-105 255T480-120Z"/></svg> <svg
+                xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                width="24px" fill="#e3e3e3"><path d="M338.5-338.5Q280-397
+                280-480t58.5-141.5Q397-680 480-680t141.5 58.5Q680-563 680-480t-58.5
+                141.5Q563-280 480-280t-141.5-58.5ZM200-440H40v-80h160v80Zm720
+                0H760v-80h160v80ZM440-760v-160h80v160h-80Zm0
+                720v-160h80v160h-80ZM256-650l-101-97 57-59 96 100-52 56Zm492 496-97-101 53-55
+                101 97-57 59Zm-98-550 97-101 59 57-100 96-56-52ZM154-212l101-97 55 53-97
+                101-59-57Z"/></svg>
+            </button>
+        </nav>
+        <main>
+            <section id="canvas-section">
+                <h2>Cube WebGL</h2>
+                <canvas id="gl-canvas"></canvas>
+            </section>
+            <section id="snippet-section">
+                <h2>Un bug ? Une panne ? Je m'occupe de tout pour vous faire gagner du temps.</h2>
+                <p>Rigoureux, patient et curieux, je suis à la recherche d'une opportunité (stage, ou premier poste) pour mettre mes compétences au service d'une équipe IT et contribuer au bon fonctionnement quotidien de votre entreprise.</p>
+            </section>
+        </main>
+        <footer>
+            <h1>Contact</h1>
+            <address>
+                <p>mohamedlakhal.contact@gmail.com</p>
+            </address>
+            <p id='copyright-year'>© XXXX Copyright: Mohamed Lakhal</p>
+        </footer>
+        <script>
+            let copyright_element = document.getElementById('copyright-year');
+            const copyright_year = Temporal.Now.plainDateISO().year;
+            copyright_element.textContent = '© ' + copyright_year + ' Copyright: Mohamed Lakhal';
+        </script>
+    </body>
+</html>

@@ -1,0 +1,139 @@
+@import url("https://fonts.googleapis.com/css?family=Roboto");
+
+:root {
+	/* hsl (fallback color) */
+	--bg-dark: hsl(154 100% 1%);
+	--bg: hsl(156 78% 3%);
+	--bg-light: hsl(159 46% 7%);
+	--text: hsl(156 93% 91%);
+	--text-muted: hsl(156 24% 66%);
+	--highlight: hsl(158 22% 35%);
+	--border: hsl(159 31% 24%);
+	--border-muted: hsl(161 59% 13%);
+	--primary: hsl(159 44% 60%);
+	--secondary: hsl(331 56% 74%);
+	--danger: hsl(9 26% 64%);
+	--warning: hsl(52 19% 57%);
+	--success: hsl(146 17% 59%);
+	--info: hsl(217 28% 65%);
+	/* oklch */
+	--bg-dark: oklch(0.1 0.025 169);
+	--bg: oklch(0.15 0.025 169);
+	--bg-light: oklch(0.2 0.025 169);
+	--text: oklch(0.96 0.05 169);
+	--text-muted: oklch(0.76 0.05 169);
+	--highlight: oklch(0.5 0.05 169);
+	--border: oklch(0.4 0.05 169);
+	--border-muted: oklch(0.3 0.05 169);
+	--primary: oklch(0.76 0.1 169);
+	--secondary: oklch(0.76 0.1 349);
+	--danger: oklch(0.7 0.05 30);
+	--warning: oklch(0.7 0.05 100);
+	--success: oklch(0.7 0.05 160);
+	--info: oklch(0.7 0.05 260);
+}
+
+body.light {
+	/* hsl (fallback color) */
+	--bg-dark: hsl(155 34% 88%);
+	--bg: hsl(155 59% 93%);
+	--bg-light: hsl(155 100% 98%);
+	--text: hsl(156 100% 2%);
+	--text-muted: hsl(159 31% 24%);
+	--highlight: hsl(156 100% 96%);
+	--border: hsl(157 17% 46%);
+	--border-muted: hsl(157 19% 58%);
+	--primary: hsl(167 100% 11%);
+	--secondary: hsl(328 41% 30%);
+	--danger: hsl(9 21% 41%);
+	--warning: hsl(52 23% 34%);
+	--success: hsl(147 19% 36%);
+	--info: hsl(217 22% 41%);
+	/* oklch */
+	--bg-dark: oklch(0.92 0.025 169);
+	--bg: oklch(0.96 0.025 169);
+	--bg-light: oklch(1 0.025 169);
+	--text: oklch(0.15 0.05 169);
+	--text-muted: oklch(0.4 0.05 169);
+	--highlight: oklch(1 0.05 169);
+	--border: oklch(0.6 0.05 169);
+	--border-muted: oklch(0.7 0.05 169);
+	--primary: oklch(0.4 0.1 169);
+	--secondary: oklch(0.4 0.1 349);
+	--danger: oklch(0.5 0.05 30);
+	--warning: oklch(0.5 0.05 100);
+	--success: oklch(0.5 0.05 160);
+	--info: oklch(0.5 0.05 260);
+}
+
+body {
+	background-color: var(--bg-dark);
+	color: var(--text);
+	font-family: Roboto, Arial, Verdana, Tahoma, sans-serif;
+	line-height: 1.6;
+
+	margin: 0;
+	padding: 0;
+}
+
+a {
+	color: var(--text);
+	font-weight: bold;
+	text-decoration: none;
+}
+
+h1 > a {
+	color: var(--text);
+}
+
+section {
+	border: 1px solid var(--border);
+}
+
+#main-navbar {
+	background-color: var(--bg);
+	border-bottom: 1px solid var(--border);
+	font-size: 1.5rem;
+
+	display: flex;
+	flex-direction: row;
+	justify-content: flex-start;
+	align-items: center;
+}
+
+#main-navbar > * {
+	margin: 0 1rem;
+}
+
+#navigation-bar-spacer {
+	flex-grow: 1;
+}
+
+#theme-switch {
+	height: 48px;
+	width: 48px;
+	padding: 0.25rem;
+	background-color: var(--bg-light);
+	border-radius: 5px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	border: none;
+	cursor: pointer;
+}
+
+#theme-switch svg {
+	fill: var(--text);
+}
+
+#theme-switch svg:last-child {
+	display: none;
+}
+
+.light #theme-switch svg:first-child {
+	display: none;
+}
+
+.light #theme-switch svg:last-child {
+	display: block;
+}
